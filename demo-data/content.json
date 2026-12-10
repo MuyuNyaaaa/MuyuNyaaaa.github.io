@@ -1,0 +1,254 @@
+{
+  "site_name": "暮雨喵喵",
+  "title_prefix": "欢迎来到",
+  "title": "LiquidHome 演示站",
+  "intro": "你好，这里是 暮雨 基于西瓜食不饱开源的 LiquidHome 所修改个人主页演示站。\n支持 Markdown 长文与轻动态、时间线照片墙、好感度查询、公开留言墙与 VRChat 云端状态联动。",
+  "intro_blocks": [
+    {
+      "id": "bio_quote",
+      "type": "quote",
+      "enabled": true,
+      "title": "",
+      "content": "把喜欢的日常与灵感，收进一块块通透的液态玻璃里。",
+      "author": "暮雨"
+    },
+    {
+      "id": "bio_about",
+      "type": "text",
+      "enabled": true,
+      "title": "关于本站",
+      "content": "你好，这里是 **暮雨** 基于西瓜食不饱开源的 **LiquidHome** 所修改个人主页演示站。\n支持 Markdown 长文与轻动态、时间线照片墙、好感度查询、公开留言墙与 VRChat 云端状态联动。"
+    },
+    {
+      "id": "bio_kv",
+      "type": "kv",
+      "enabled": true,
+      "title": "基本档案",
+      "items": [
+        {
+          "label": "作者",
+          "value": "暮雨"
+        },
+        {
+          "label": "架构",
+          "value": "PHP 8.3 + 三存储引擎"
+        },
+        {
+          "label": "部署方式",
+          "value": "1Panel / Docker / 虚拟主机"
+        },
+        {
+          "label": "开源协议",
+          "value": "MIT License"
+        }
+      ]
+    },
+    {
+      "id": "bio_tags",
+      "type": "tags",
+      "enabled": true,
+      "title": "内置特性",
+      "tone": "accent",
+      "items": [
+        "Liquid Glass",
+        "6 套精品主题",
+        "积木式简介",
+        "VRChat 监控",
+        "Markdown 博客"
+      ]
+    },
+    {
+      "id": "bio_stats",
+      "type": "stats",
+      "enabled": true,
+      "title": "开源特性指标",
+      "items": [
+        {
+          "label": "日夜双模式与多主题适配",
+          "value": "6 套主题",
+          "percent": 100
+        },
+        {
+          "label": "Bento 首页自由排版",
+          "value": "支持排序/开关",
+          "percent": 100
+        }
+      ]
+    },
+    {
+      "id": "bio_tip",
+      "type": "callout",
+      "enabled": true,
+      "title": "交互小提示",
+      "tone": "info",
+      "content": "演示站已开启顶部主题切换按钮，可以点击右上角调色盘实时试玩 6 套不同审美主题，或前往「在线后台演示」体验积木简介编辑与首页板块排序。"
+    }
+  ],
+  "avatar": "assets/avatar-default.svg",
+  "accent_color": "#d92b55",
+  "theme_preset": "liquid-glass",
+  "allow_visitor_theme": true,
+  "icp_text": "LiquidHome · modified by 暮雨",
+  "icp_url": "https://github.com/MuyuNyaaaa",
+  "projects": [
+    {
+      "title": "在线后台演示",
+      "desc": "直接进入 Liquid Glass 后台沙盒体验",
+      "icon": "link",
+      "link": "admin/dashboard.html",
+      "enabled": true
+    },
+    {
+      "title": "GitHub · MuyuNyaaaa",
+      "desc": "查看 LiquidHome 修改版仓库与最新更新",
+      "icon": "github",
+      "link": "https://github.com/MuyuNyaaaa",
+      "enabled": true
+    },
+    {
+      "title": "项目文档",
+      "desc": "查看 LiquidHome 部署与安全文档",
+      "icon": "link",
+      "link": "https://github.com/MuyuNyaaaa",
+      "enabled": true
+    }
+  ],
+  "contact": {
+    "qq": "",
+    "wechat": "",
+    "email": "Muyu_nya@outlook.com",
+    "github": "MuyuNyaaaa",
+    "show_qq": false,
+    "show_wechat": false,
+    "show_email": true,
+    "show_github": true
+  },
+  "music_player": {
+    "enabled": true,
+    "mode": "list",
+    "autoplay": false,
+    "default_volume": 30,
+    "playlist": []
+  },
+  "default_lang": "zh-CN",
+  "bg_mode": "default",
+  "bg_image": "",
+  "bg_blur": 8,
+  "bg_opacity": 72,
+  "bg_updated_at": 0,
+  "announcement": {
+    "enabled": true,
+    "text": "欢迎体验由暮雨制作的LiquidHome开源演示站，点击查看部署说明",
+    "link": "https://github.com/MuyuNyaaaa"
+  },
+  "gradient_colors": [
+    "#aa9ef2",
+    "#b3dbf3",
+    "#a9b3df"
+  ],
+  "gradient_animate": true,
+  "posts_enabled": true,
+  "project_link_confirm": true,
+  "vrc_public": true,
+  "vrc_settings": {
+    "stealth_mode": false,
+    "show_world": true,
+    "hide_private_world": true,
+    "private_world_label": "私密空间",
+    "show_status_desc": true,
+    "show_duration": true,
+    "show_heatmap": true,
+    "show_profile_card": true,
+    "join_me_glow": true,
+    "friend_sync_enabled": false,
+    "alert_email_enabled": false
+  },
+  "favorability_enabled": true,
+  "favorability_rules": {
+    "tiers": [
+      {
+        "min": 90,
+        "label": "特别在意",
+        "message": "特别珍视的挚友！"
+      },
+      {
+        "min": 80,
+        "label": "关系很好",
+        "message": "关系很好的朋友，相处时留下了许多开心回忆"
+      },
+      {
+        "min": 70,
+        "label": "相处愉快",
+        "message": "会认真记住名字的好朋友"
+      },
+      {
+        "min": 60,
+        "label": "颇有好感",
+        "message": "熟悉感正在一点点累积"
+      },
+      {
+        "min": 40,
+        "label": "普通朋友",
+        "message": "认识的普通朋友"
+      },
+      {
+        "min": 0,
+        "label": "慢慢了解",
+        "message": "还在慢慢了解与熟悉中"
+      }
+    ],
+    "unknown_label": "未知",
+    "unknown_message": "我们也许还不太熟",
+    "not_found_title": "没有找到记录",
+    "not_found_message": "我们也许还不太熟"
+  },
+  "home_layout": [
+    {
+      "id": "posts",
+      "enabled": true,
+      "span": 3,
+      "title": "最新动态"
+    },
+    {
+      "id": "vrc",
+      "enabled": true,
+      "span": 3,
+      "title": "VRChat"
+    },
+    {
+      "id": "about",
+      "enabled": true,
+      "span": 2,
+      "title": "关于我"
+    },
+    {
+      "id": "links",
+      "enabled": true,
+      "span": 1,
+      "title": "在别处找到我"
+    },
+    {
+      "id": "photos",
+      "enabled": true,
+      "span": 3,
+      "title": "照片"
+    },
+    {
+      "id": "contact",
+      "enabled": true,
+      "span": 3,
+      "title": "联系我"
+    }
+  ],
+  "module_switches": {
+    "photowall": true,
+    "community": true,
+    "contact": true,
+    "quick_note": true,
+    "intro_animation": true,
+    "friends": true,
+    "language_switcher": true
+  },
+  "meta_title": "",
+  "share_title": ""
+}

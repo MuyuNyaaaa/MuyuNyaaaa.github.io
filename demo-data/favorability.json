@@ -1,0 +1,602 @@
+[
+{
+"username": "星野",
+"score": 98,
+"update_date": "2026/12/09"
+},
+{
+"username": "白猫",
+"score": 94,
+"update_date": "2026/12/09"
+},
+{
+"username": "月见",
+"score": 97,
+"update_date": "2026/12/09"
+},
+{
+"username": "青柠",
+"score": 97,
+"update_date": "2026/12/09"
+},
+{
+"username": "雪糕",
+"score": 83,
+"update_date": "2026/12/09"
+},
+{
+"username": "阿岚",
+"score": 82,
+"update_date": "2026/12/09"
+},
+{
+"username": "小满",
+"score": 86,
+"update_date": "2026/12/09"
+},
+{
+"username": "晚风",
+"score": 84,
+"update_date": "2026/12/09"
+},
+{
+"username": "柚子",
+"score": 84,
+"update_date": "2026/12/09"
+},
+{
+"username": "浅海",
+"score": 81,
+"update_date": "2026/12/09"
+},
+{
+"username": "木子",
+"score": 85,
+"update_date": "2026/12/09"
+},
+{
+"username": "南栀",
+"score": 88,
+"update_date": "2026/12/09"
+},
+{
+"username": "秋刀鱼",
+"score": 72,
+"update_date": "2026/12/09"
+},
+{
+"username": "云雀",
+"score": 72,
+"update_date": "2026/12/09"
+},
+{
+"username": "夏目",
+"score": 77,
+"update_date": "2026/12/09"
+},
+{
+"username": "北岛",
+"score": 78,
+"update_date": "2026/12/09"
+},
+{
+"username": "一茶",
+"score": 79,
+"update_date": "2026/12/09"
+},
+{
+"username": "花凛",
+"score": 70,
+"update_date": "2026/12/09"
+},
+{
+"username": "千夏",
+"score": 78,
+"update_date": "2026/12/09"
+},
+{
+"username": "凉宫",
+"score": 78,
+"update_date": "2026/12/09"
+},
+{
+"username": "桃桃",
+"score": 71,
+"update_date": "2026/12/09"
+},
+{
+"username": "糖糖",
+"score": 73,
+"update_date": "2026/12/09"
+},
+{
+"username": "橘子汽水",
+"score": 77,
+"update_date": "2026/12/09"
+},
+{
+"username": "奶盖",
+"score": 71,
+"update_date": "2026/12/09"
+},
+{
+"username": "布丁",
+"score": 65,
+"update_date": "2026/12/09"
+},
+{
+"username": "麻薯",
+"score": 66,
+"update_date": "2026/12/09"
+},
+{
+"username": "汤圆",
+"score": 67,
+"update_date": "2026/12/09"
+},
+{
+"username": "团子",
+"score": 60,
+"update_date": "2026/12/09"
+},
+{
+"username": "小鹿",
+"score": 66,
+"update_date": "2026/12/09"
+},
+{
+"username": "阿喵",
+"score": 69,
+"update_date": "2026/12/09"
+},
+{
+"username": "Luna",
+"score": 66,
+"update_date": "2026/12/09"
+},
+{
+"username": "Mika",
+"score": 65,
+"update_date": "2026/12/09"
+},
+{
+"username": "Sora",
+"score": 66,
+"update_date": "2026/12/09"
+},
+{
+"username": "Rin",
+"score": 64,
+"update_date": "2026/12/09"
+},
+{
+"username": "Kaito",
+"score": 66,
+"update_date": "2026/12/09"
+},
+{
+"username": "Yuki",
+"score": 65,
+"update_date": "2026/12/09"
+},
+{
+"username": "Hana",
+"score": 69,
+"update_date": "2026/12/09"
+},
+{
+"username": "Ren",
+"score": 66,
+"update_date": "2026/12/09"
+},
+{
+"username": "Aoi",
+"score": 60,
+"update_date": "2026/12/09"
+},
+{
+"username": "Tomo",
+"score": 65,
+"update_date": "2026/12/09"
+},
+{
+"username": "Kira",
+"score": 66,
+"update_date": "2026/12/09"
+},
+{
+"username": "Nagi",
+"score": 69,
+"update_date": "2026/12/09"
+},
+{
+"username": "Sena",
+"score": 47,
+"update_date": "2026/12/09"
+},
+{
+"username": "Haru",
+"score": 46,
+"update_date": "2026/12/09"
+},
+{
+"username": "Riku",
+"score": 43,
+"update_date": "2026/12/09"
+},
+{
+"username": "Mio",
+"score": 55,
+"update_date": "2026/12/09"
+},
+{
+"username": "Yuu",
+"score": 48,
+"update_date": "2026/12/09"
+},
+{
+"username": "Kohaku",
+"score": 51,
+"update_date": "2026/12/09"
+},
+{
+"username": "Shiro",
+"score": 43,
+"update_date": "2026/12/09"
+},
+{
+"username": "Kuro",
+"score": 48,
+"update_date": "2026/12/09"
+},
+{
+"username": "风见",
+"score": 44,
+"update_date": "2026/12/09"
+},
+{
+"username": "雨宫",
+"score": 54,
+"update_date": "2026/12/09"
+},
+{
+"username": "凉太",
+"score": 40,
+"update_date": "2026/12/09"
+},
+{
+"username": "悠真",
+"score": 52,
+"update_date": "2026/12/09"
+},
+{
+"username": "结衣",
+"score": 55,
+"update_date": "2026/12/09"
+},
+{
+"username": "美咲",
+"score": 53,
+"update_date": "2026/12/09"
+},
+{
+"username": "千寻",
+"score": 53,
+"update_date": "2026/12/09"
+},
+{
+"username": "绫乃",
+"score": 54,
+"update_date": "2026/12/09"
+},
+{
+"username": "琴音",
+"score": 46,
+"update_date": "2026/12/09"
+},
+{
+"username": "诗织",
+"score": 45,
+"update_date": "2026/12/09"
+},
+{
+"username": "夜莺",
+"score": 40,
+"update_date": "2026/12/09"
+},
+{
+"username": "流萤",
+"score": 44,
+"update_date": "2026/12/09"
+},
+{
+"username": "拾光",
+"score": 44,
+"update_date": "2026/12/09"
+},
+{
+"username": "南风",
+"score": 55,
+"update_date": "2026/12/09"
+},
+{
+"username": "北辰",
+"score": 48,
+"update_date": "2026/12/09"
+},
+{
+"username": "白露",
+"score": 43,
+"update_date": "2026/12/09"
+},
+{
+"username": "霜序",
+"score": 55,
+"update_date": "2026/12/09"
+},
+{
+"username": "惊蛰",
+"score": 43,
+"update_date": "2026/12/09"
+},
+{
+"username": "小寒",
+"score": 50,
+"update_date": "2026/12/09"
+},
+{
+"username": "谷雨",
+"score": 41,
+"update_date": "2026/12/09"
+},
+{
+"username": "Momo",
+"score": 55,
+"update_date": "2026/12/09"
+},
+{
+"username": "Coco",
+"score": 41,
+"update_date": "2026/12/09"
+},
+{
+"username": "Nana",
+"score": 56,
+"update_date": "2026/12/09"
+},
+{
+"username": "Peco",
+"score": 42,
+"update_date": "2026/12/09"
+},
+{
+"username": "Rara",
+"score": 46,
+"update_date": "2026/12/09"
+},
+{
+"username": "Toto",
+"score": 50,
+"update_date": "2026/12/09"
+},
+{
+"username": "Umi",
+"score": 57,
+"update_date": "2026/12/09"
+},
+{
+"username": "Kiki",
+"score": 44,
+"update_date": "2026/12/09"
+},
+{
+"username": "Lulu",
+"score": 33,
+"update_date": "2026/12/09"
+},
+{
+"username": "阿呆",
+"score": 24,
+"update_date": "2026/12/09"
+},
+{
+"username": "阿瓜",
+"score": 38,
+"update_date": "2026/12/09"
+},
+{
+"username": "阿卷",
+"score": 10,
+"update_date": "2026/12/09"
+},
+{
+"username": "阿布",
+"score": 36,
+"update_date": "2026/12/09"
+},
+{
+"username": "小七",
+"score": 35,
+"update_date": "2026/12/09"
+},
+{
+"username": "小九",
+"score": 17,
+"update_date": "2026/12/09"
+},
+{
+"username": "十一",
+"score": 14,
+"update_date": "2026/12/09"
+},
+{
+"username": "十三",
+"score": 17,
+"update_date": "2026/12/09"
+},
+{
+"username": "二两",
+"score": 38,
+"update_date": "2026/12/09"
+},
+{
+"username": "半斤",
+"score": 32,
+"update_date": "2026/12/09"
+},
+{
+"username": "Echo",
+"score": 14,
+"update_date": "2026/12/09"
+},
+{
+"username": "Nova",
+"score": 25,
+"update_date": "2026/12/09"
+},
+{
+"username": "Iris",
+"score": 13,
+"update_date": "2026/12/09"
+},
+{
+"username": "Leo",
+"score": 14,
+"update_date": "2026/12/09"
+},
+{
+"username": "Ash",
+"score": 26,
+"update_date": "2026/12/09"
+},
+{
+"username": "Ryu",
+"score": 29,
+"update_date": "2026/12/09"
+},
+{
+"username": "Kai",
+"score": 24,
+"update_date": "2026/12/09"
+},
+{
+"username": "Jin",
+"score": 31,
+"update_date": "2026/12/09"
+},
+{
+"username": "Rei",
+"score": 32,
+"update_date": "2026/12/09"
+},
+{
+"username": "Yui",
+"score": 39,
+"update_date": "2026/12/09"
+},
+{
+"username": "Mochi",
+"score": 16,
+"update_date": "2026/12/09"
+},
+{
+"username": "Pudding",
+"score": 10,
+"update_date": "2026/12/09"
+},
+{
+"username": "Soda",
+"score": 17,
+"update_date": "2026/12/09"
+},
+{
+"username": "Toast",
+"score": 31,
+"update_date": "2026/12/09"
+},
+{
+"username": "Pixel",
+"score": 32,
+"update_date": "2026/12/09"
+},
+{
+"username": "Ghost",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "Cloud",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "Rain",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "Snow",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "Star",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客110",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客111",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客112",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客113",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客114",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客115",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客116",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客117",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客118",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客119",
+"score": 0,
+"update_date": "2026/12/09"
+},
+{
+"username": "访客120",
+"score": 0,
+"update_date": "2026/12/09"
+}
+]

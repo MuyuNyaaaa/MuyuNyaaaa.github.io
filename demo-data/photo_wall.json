@@ -1,0 +1,306 @@
+[
+  {
+    "id": "album_b6fedca8cfee",
+    "title": "示例相册 · 光影",
+    "description": "占位示例相册，可替换成自己的照片",
+    "date": "all time",
+    "confirm_view": false,
+    "photos": [],
+    "timeline": [
+      {
+        "id": "node_136bce9e2c7e",
+        "date": "2026",
+        "title": "示例节点 1",
+        "description": "这是一个时间线节点示例",
+        "photos": [
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "album_8c936f95c70f",
+    "title": "示例相册 · 需确认",
+    "description": "开启「查看前需要确认」的相册示例",
+    "date": "all time",
+    "confirm_view": true,
+    "photos": [],
+    "timeline": [
+      {
+        "id": "node_767e46d571a1",
+        "date": "",
+        "title": "示例节点 1",
+        "description": "这是一个时间线节点示例",
+        "photos": [
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "album_2ab76706b5fc",
+    "title": "示例相册 · 日常",
+    "description": "时间线相册示例",
+    "date": "2026.1.1~12.1",
+    "confirm_view": false,
+    "photos": [],
+    "timeline": [
+      {
+        "id": "node_0e23bda5e3df",
+        "date": "1.1-8.31",
+        "title": "示例节点 1",
+        "description": "这是一个时间线节点示例",
+        "photos": [
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          }
+        ]
+      },
+      {
+        "id": "node_10fd6efd04d2",
+        "date": "10.1-10.31",
+        "title": "示例节点 2",
+        "description": "这是一个时间线节点示例",
+        "photos": [
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          }
+        ]
+      },
+      {
+        "id": "node_1a1d4a4d16b2",
+        "date": "11.1-11.30",
+        "title": "示例节点 3",
+        "description": "这是一个时间线节点示例",
+        "photos": [
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          },
+          {
+            "url": "assets/demo-photo-1.svg",
+            "caption": "",
+            "thumbnail": "assets/demo-photo-1.svg",
+            "preview_url": "assets/demo-photo-1.svg"
+          }
+        ]
+      }
+    ]
+  }
+]

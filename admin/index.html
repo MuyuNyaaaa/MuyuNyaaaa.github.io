@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>后台演示入口 - XiGua_Ohh · LiquidHome</title>
+    <link rel="icon" href="../assets/app-icon.svg" type="image/svg+xml">
+    <script src="../demo-mock.js?v=20261207-3"></script>
+    <script>(function(r){try{var d=localStorage.getItem('gScheme')==='dark';r.setAttribute('data-g-scheme',d?'dark':'light');}catch(e){r.setAttribute('data-g-scheme','light');}})(document.documentElement);</script>
+    <link rel="stylesheet" href="../style/glass-tokens.css?v=20261208-1">
+    <link rel="stylesheet" href="../style/admin-glass.css?v=20261208-1">
+</head>
+<body>
+    <div class="lh-bg" aria-hidden="true"></div>
+    <main class="lh-auth-shell">
+        <section class="lh-glass lh-auth-card">
+            <div class="lh-auth-top">
+                <a class="lh-brand-pill" href="../index.html"><img src="../assets/avatar-default.svg" alt="XiGua_Ohh"><span>XiGua_Ohh</span></a>
+                <button type="button" class="lh-btn lh-btn-sm" id="schemeToggle">切换明暗</button>
+            </div>
+            <h1 class="lh-auth-title">在线演示后台</h1>
+            <p class="lh-auth-sub">GitHub Pages 沙盒模式已预置演示账号，点击下方按钮即可直接进入控制台体验全部功能（所有修改仅保存于你的浏览器本地）。</p>
+            <div class="lh-field"><label>演示账号</label><input class="lh-input" value="demo_admin" readonly></div>
+            <div class="lh-field"><label>演示密码</label><input class="lh-input" type="password" value="DemoPass!2026" readonly></div>
+            <div class="lh-row" style="margin-top:20px;justify-content:space-between;">
+                <a class="lh-btn" href="../index.html">返回前台</a>
+                <a class="lh-btn lh-btn-primary" href="dashboard.html">一键免密进入控制台 →</a>
+            </div>
+        </section>
+    </main>
+    <script>
+    document.getElementById('schemeToggle').addEventListener('click', function () {
+        var r = document.documentElement;
+        var next = r.getAttribute('data-g-scheme') === 'dark' ? 'light' : 'dark';
+        r.setAttribute('data-g-scheme', next);
+        try { localStorage.setItem('gScheme', next); } catch (e) {}
+    });
+    </script>
+</body>
+</html>
