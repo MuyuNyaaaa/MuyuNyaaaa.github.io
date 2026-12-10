@@ -2,7 +2,7 @@
 
 基于 [XiGuaOhh/LiquidHome](https://github.com/XiGuaOhh/LiquidHome) 修改的 Liquid Glass 个人主页演示站，**纯静态**，没有任何后端。
 
-- 在线演示：<https://muyunyaaa.github.io>
+- 在线演示：<https://muyunyaaaa.github.io>
 - 上游项目：<https://github.com/XiGuaOhh/LiquidHome>
 - 协议：MIT（见 [LICENSE](LICENSE)）
 
